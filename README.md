@@ -70,6 +70,8 @@ O vídeo também pausa fora da tela e quando a aba está oculta. As fontes e a b
 Requer **Node.js 20 ou superior**. Não é necessário instalar dependências para iniciar o site.
 
 ```sh
+git clone https://github.com/vkvtomaz/cultura-3d.git
+cd cultura-3d
 npm run dev
 ```
 
